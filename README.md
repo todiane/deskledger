@@ -99,7 +99,7 @@ Would rather not follow the steps yourself? Give your AI assistant the install i
 1. Open **[INSTALL-WITH-AI.md](INSTALL-WITH-AI.md)** and copy everything in it (or download the file).
 2. Paste it into your AI tool, or upload it, and say: *"Follow these instructions and install DeskLedger for me."*
 
-This works best with tools that can run commands on your computer, such as Claude Code, Codex or Cursor. A normal chat window can't download or install anything, but it can still walk you through the steps one at a time. DeskLedger is Windows-only, and the instructions tell the AI to stop if you are on anything else. Read the file first if you like: it is short, plain text.
+This works best with tools that can run commands on your computer, such as Claude Code, Codex or Cursor. A normal chat window can't download or install anything, but it can still walk you through the steps one at a time. As with everything else here, you use this at your own risk: see the [disclaimer](#disclaimer). DeskLedger is Windows-only, and the instructions tell the AI to stop if you are on anything else. Read the file first if you like: it is short, plain text.
 
 ---
 

@@ -12,6 +12,14 @@ https://github.com/todiane/deskledger
 Work through the steps below in order. Explain what you are doing in plain, friendly language.
 Assume the person is not technical.
 
+## Disclaimer: tell the user this first
+
+Before doing anything, show the user this notice in your own words and make sure they are happy to go ahead:
+
+> DeskLedger is free, open-source software provided "as is" under the MIT License, with no warranty of any kind. It is bookkeeping software, not accounting, tax or legal advice. You are choosing to let an AI assistant download and install it on your computer, and you use both the AI's actions and DeskLedger **entirely at your own risk**. The author is not responsible for any loss, damage, incorrect figures, lost data or tax consequences. Keep your own backups and check your figures with a qualified accountant.
+
+If the user does not agree, stop and do not install anything.
+
 ## Before you start: can you run commands?
 
 - **If you can run commands on the user's computer** (for example Claude Code, Codex, Cursor, or
