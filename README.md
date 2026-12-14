@@ -86,8 +86,20 @@ DeskLedger is for **Windows 10 and 11 only**. It is not available for macOS or L
 |--------|----------|------------|
 | [Desktop App (Windows)](#desktop-app-windows) | A standalone Windows app for non-technical users — no Python needed | Easy |
 | [Local Development](#local-development) | Running from source on Windows, testing, or personal use on your computer | Easy |
+| [Install with an AI assistant](#install-with-an-ai-assistant) | Let an AI tool that can run commands (Claude Code, Codex, Cursor and similar) do the setup for you | Easiest |
 
 > Prefer to run DeskLedger on a server instead? That's not covered here by design — DeskLedger is built for local, single-user use. If you want to host it yourself, it's an ordinary Django app and you can wire up your own server setup.
+
+---
+
+## Install with an AI assistant
+
+Would rather not follow the steps yourself? Give your AI assistant the install instructions and let it do the work.
+
+1. Open **[INSTALL-WITH-AI.md](INSTALL-WITH-AI.md)** and copy everything in it (or download the file).
+2. Paste it into your AI tool, or upload it, and say: *"Follow these instructions and install DeskLedger for me."*
+
+This works best with tools that can run commands on your computer, such as Claude Code, Codex or Cursor. A normal chat window can't download or install anything, but it can still walk you through the steps one at a time. As with everything else here, you use this at your own risk: see the [disclaimer](#disclaimer). DeskLedger is Windows-only, and the instructions tell the AI to stop if you are on anything else. Read the file first if you like: it is short, plain text.
 
 ---
 
